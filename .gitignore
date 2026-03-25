@@ -1,0 +1,5 @@
+# Ignore compiled objects and binaries
+*.o
+*.a
+hotspot
+grid_thermal_map
